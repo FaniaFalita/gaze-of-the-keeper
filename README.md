@@ -28,8 +28,8 @@
    ```bash
    https://github.com/FaniaFalita/gaze-of-the-keeper.git
    ```
-2. Open **Unity Hub**, click **Add**, and select the `gaze-of-the-keeper` project folder.
-3. Open the project in Unity to inspect the scenes, C# scripts, and VR configurations.
+2. Open **Unity Hub**, click **Add**, and select the cloned `gaze-of-the-keeper` project folder.
+3. Make sure to launch the project using **Unity `2019.4.41f2`** to ensure full compatibility with the Google VR SDK.
 
 ---
 *Designed and developed by [Efania Falita Miyarhadi](https://github.com/FaniaFalita) — Final Exam Project (UAS) for the Realitas Virtual (Virtual Reality) Course.*
